@@ -69,7 +69,7 @@ The installer is generated at:
 
 ## Author
 
-- **Publisher / Author:** Burak Taşcı
+- **Publisher / Author:** Made with Antigravity Orchestrator Gemini4 Neon High
 
 ## Disclaimer
 
