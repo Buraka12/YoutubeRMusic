@@ -1,0 +1,32 @@
+[package]
+name = "youtube-mrusic"
+version = "0.1.0"
+description = "Lightweight YouTube Music desktop wrapper with toggleable dual-layer ad-blocker"
+authors = ["Burak Taşcı"]
+edition = "2021"
+default-run = "YoutubeRMusic"
+
+[lib]
+name = "app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "YoutubeRMusic"
+path = "src/main.rs"
+
+[package.metadata.tauri-winres]
+OriginalFilename = "YoutubeRMusic.exe"
+InternalName = "YoutubeRMusic"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png", "image-ico"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+url = "2"
+
+[target.'cfg(target_os = "windows")'.dependencies]
+webview2-com = "0.39"
+windows-core = "0.62"

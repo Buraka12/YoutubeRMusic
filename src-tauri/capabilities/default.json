@@ -1,0 +1,17 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Allow YouTube Music remote origins to invoke core and custom Tauri commands",
+  "windows": [
+    "main"
+  ],
+  "remote": {
+    "urls": [
+      "https://music.youtube.com/*",
+      "https://*.youtube.com/*"
+    ]
+  },
+  "permissions": [
+    "core:default"
+  ]
+}
