@@ -1,4 +1,5 @@
 # YoutubeRMusic
+!! Made With AI !!
 
 A lightweight, native-feeling desktop wrapper for [YouTube Music](https://music.youtube.com) built with **Rust** and **Tauri v2**, featuring a toggleable dual-layer ad-blocker and zero Node.js/React frontend build overhead.
 
